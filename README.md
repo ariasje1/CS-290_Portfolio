@@ -2,7 +2,6 @@
 
 A full-stack MERN (MongoDB, Express, React, Node.js) app for logging workouts. You can create, view, edit and delete exercises through a React single-page app backed by a REST API.
 
-Built for CS 290 (Web Development) at Oregon State University, Fall 2025, Assignment 9.
 
 ## Features
 
